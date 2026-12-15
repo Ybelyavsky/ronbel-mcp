@@ -32,7 +32,13 @@ cardboard grade, color, print type and quantity.]
 
 ## Пример запроса
 
-[пример tools/call или curl]
+```bash
+curl --location 'https://app.ronbel.ru/api/box' \
+--header 'Content-Type: application/json' \
+--data '{"fefco":"0201","length":600,"width":400,"height":400,"type":"t23","color":"bury","print":"print_no","quantity":1000}'
+```
+
+Ответ: `price: 88.21` RUB/шт., срок ~15 дней, ссылка на страницу заказа.
 
 ## Документация
 

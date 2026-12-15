@@ -1,6 +1,6 @@
 {
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-    "name": "io.github.<ваш-логин>/ronbel-box-calculator",
+    "name": "io.github.Ybelyavsky/ronbel-box-calculator",
     "title": "Ronbel Box Calculator",
     "description": "Price quotes and lead times for custom corrugated cardboard boxes from the Ronbel factory, Russia.",
     "version": "1.0.0",
