@@ -1,0 +1,153 @@
+/*
+ * Микроразметка Schema.org (JSON-LD) для сайтов ronbel.ru и app.ronbel.ru
+ *
+ * КАК ИСПОЛЬЗОВАТЬ:
+ * Каждый блок — отдельный <script type="application/ld+json">...</script>,
+ * вставляемый в <head> соответствующей страницы перед </head>.
+ *
+ * Раскладка по страницам:
+ *   Блок 1 (Organization)  — на ВСЕ страницы обоих доменов.
+ *   Блок 2 (WebPage)      — на страницу документации /api_box.
+ *   Блок 3 (FAQPage)      — на страницу документации /api_box или страницу справки.
+ *   Блок 4 (Product)      — на карточки товара (шаблон: подставить данные расчёта).
+ *
+ * Проверка: https://validator.schema.org и Google Rich Results Test.
+ */
+
+/* ==================== БЛОК 1: Organization ====================
+ * Вставить на все страницы ronbel.ru и app.ronbel.ru            */
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ronbel.ru/#organization",
+  "name": "Ронбел",
+  "alternateName": "Ronbel",
+  "description": "Фабрика гофрокоробок: производство и онлайн-расчёт картонных коробок по каталогу FEFCO с доставкой по России.",
+  "url": "https://ronbel.ru",
+  "logo": "https://ronbel.ru/logo.png",
+  "email": "zakaz@ronbel.ru",
+  "telephone": "+7 495 278-02-09",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Новомарусинский проезд, д. 10",
+    "addressLocality": "Люберцы",
+    "addressRegion": "Московская область",
+    "addressCountry": "RU"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "zakaz@ronbel.ru",
+    "telephone": "+7 495 278-02-09",
+    "contactType": "sales",
+    "areaServed": "RU",
+    "availableLanguage": ["ru"]
+  },
+  "sameAs": [
+    "https://app.ronbel.ru"
+  ]
+}
+
+/* ==================== БЛОК 2: WebPage (документация API) ====================
+ * Вставить на страницу https://app.ronbel.ru/api_box              */
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://app.ronbel.ru/api_box#webpage",
+  "url": "https://app.ronbel.ru/api_box",
+  "name": "API расчёта картонных коробок — Ронбел",
+  "description": "Документация публичного API и MCP-сервера фабрики Ронбел для расчёта цены и сроков изготовления гофрокоробок по параметрам: конструкция FEFCO, размеры, марка картона, цвет, печать, тираж. Без авторизации.",
+  "inLanguage": "ru",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://app.ronbel.ru/#website",
+    "url": "https://app.ronbel.ru",
+    "name": "Ронбел — онлайн-калькулятор коробок"
+  },
+  "about": {
+    "@id": "https://ronbel.ru/#organization"
+  }
+}
+
+/* ==================== БЛОК 3: FAQPage ====================
+ * Вставить на страницу документации /api_box или справки          */
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что такое код FEFCO в расчёте коробки?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FEFCO — международный каталог конструкций гофрокоробок. Например, FEFCO 0201 — обычная четырёхклапанная транспортная коробка, 0427 — самосборная почтовая коробка, 0426 — коробка под пиццу, 0330 — крышка и дно."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем отличаются марки гофрокартона Т-21, Т-23, Т-24, П-32 и С-42?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Т-21, Т-22, Т-23, Т-24 — трёхслойный гофрокартон разной толщины и прочности. П-32 — пятислойный картон (профиль BC) для тяжёлых грузов. С-42 — семислойный сверхпрочный картон (профиль CCC). МГК — микрогофрокартон (профиль E) для лёгких товаров."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужна ли авторизация для API расчёта коробок Ронбел?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. API доступно без ключей и токенов: достаточно отправить POST-запрос на https://app.ronbel.ru/api/box с параметрами коробки. Есть также публичный MCP-сервер для подключения к ИИ-ассистентам."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как подключить расчёт коробок к ИИ-ассистенту?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Добавьте публичный MCP-сервер Ронбел в настройках ассистента: {\"mcpServers\": {\"ronbel-box-calculator\": {\"url\": \"https://app.ronbel.ru/mcp\"}}}. Ассистент сможет рассчитывать цены и сроки коробок по запросам пользователей."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Какие параметры нужны для расчёта коробки?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Внутренние размеры (длина, ширина, высота в мм), код конструкции FEFCO, марка картона, цвет (бурый или белый), количество цветов печати и тираж."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Где находится фабрика Ронбел и возможен ли самовывоз?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Фабрика расположена в г. Люберцы, Московская область, Новомарусинский проезд, д. 10. Самовывоз возможен — адрес указан в каждом расчёте."
+      }
+    }
+  ]
+}
+
+/* ==================== БЛОК 4: Product / Offer (шаблон карточки товара) ====================
+ * Генерировать на странице каждого расчёта/товара, подставив данные.
+ * ВАЖНО: цену указывайте фактическую на момент генерации страницы.    */
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Гофрокороб, FEFCO 0201, 600х400х400 мм., Т-23, бурый",
+  "description": "Четырёхклапанный гофрокороб из трёхслойного картона Т-23, бурый, внутренние размеры 600х400х400 мм.",
+  "image": "https://app.ronbel.ru/img/fefco/0201.gif",
+  "brand": {
+    "@type": "Brand",
+    "name": "Ронбел"
+  },
+  "manufacturer": {
+    "@id": "https://ronbel.ru/#organization"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://app.ronbel.ru/korobka/client/samovyvoz/0201/600/400/400/t23/bury/print_no/options_no/price/1000",
+    "priceCurrency": "RUB",
+    "price": "89.42",
+    "availability": "https://schema.org/MadeToOrder",
+    "itemCondition": "https://schema.org/NewCondition",
+    "businessFunction": "http://purl.org/goodrelations/v1#Sell"
+  }
+}
