@@ -151,9 +151,6 @@ curl --location 'https://app.ronbel.ru/api/box' \
 
 - `calculate-box-price` — расчёт цены и сроков коробки по параметрам (аналог POST /api/box)
 - `find-similar-boxes` — подбор похожих коробок по размерам и FEFCO
-- `select-box-for-product` — подбор коробки под габариты товара (не меньше и не сильно больше)
-- `calculate-delivery-cost` — расчёт стоимости доставки
-
 ---
 
 *Документация актуальна на момент публикации. Онлайн-версия: https://app.ronbel.ru/api_box*

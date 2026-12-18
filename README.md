@@ -27,8 +27,6 @@ cardboard grade, color, print type and quantity.]
 |---|---|
 | `calculate-box-price` | Цена и сроки коробки по размерам, FEFCO, марке картона, цвету, печати, тиражу |
 | `find-similar-boxes` | Похожие коробки по размерам и конструкции |
-| `select-box-for-product` | Подбор коробки под габариты товара |
-| `calculate-delivery-cost` | Расчёт стоимости доставки |
 
 ## Пример запроса
 
