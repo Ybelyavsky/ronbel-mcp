@@ -3,7 +3,7 @@
     "name": "io.github.Ybelyavsky/ronbel-box-calculator",
     "title": "Ronbel Box Calculator",
     "description": "Price quotes and lead times for custom corrugated cardboard boxes from the Ronbel factory, Russia.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "websiteUrl": "https://app.ronbel.ru/api_box",
     "repository": {
         "url": "https://github.com/Ybelyavsky/ronbel-mcp",
@@ -13,6 +13,33 @@
         {
         "type": "streamable-http",
         "url": "https://app.ronbel.ru/mcp"
+        }
+    ],
+    "icons": [
+        {
+            "src": "https://app.ronbel.ru/img/logo/ronbel-mcp-logo-32.png",
+            "mimeType": "image/png",
+            "sizes": ["32x32"]
+        },
+        {
+            "src": "https://app.ronbel.ru/img/logo/ronbel-mcp-logo-48.png",
+            "mimeType": "image/png",
+            "sizes": ["48x48"]
+        },
+        {
+            "src": "https://app.ronbel.ru/img/logo/ronbel-mcp-logo-64.png",
+            "mimeType": "image/png",
+            "sizes": ["64x64"]
+        },
+        {
+            "src": "https://app.ronbel.ru/img/logo/ronbel-mcp-logo-512.png",
+            "mimeType": "image/png",
+            "sizes": ["512x512"]
+        },
+        {
+            "src": "https://app.ronbel.ru/img/logo/ronbel-mcp-logo.svg",
+            "mimeType": "image/svg+xml",
+            "sizes": ["any"]
         }
     ]
 }
