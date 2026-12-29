@@ -2,9 +2,9 @@
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "name": "io.github.Ybelyavsky/ronbel-box-calculator",
     "title": "Ronbel Box Calculator",
-    "description": "Price quotes and lead times for custom corrugated cardboard boxes from the Ronbel factory, Russia.",
-    "version": "1.0.1",
-    "websiteUrl": "https://app.ronbel.ru/api_box",
+    "description": "Custom and stock box prices, lead times, contacts and delivery terms from Ronbel, Russia.",
+    "version": "1.1.0",
+    "websiteUrl": "https://app.ronbel.ru/mcp_box",
     "repository": {
         "url": "https://github.com/Ybelyavsky/ronbel-mcp",
         "source": "github"
