@@ -3,7 +3,7 @@
     "name": "io.github.Ybelyavsky/ronbel-box-calculator",
     "title": "Ronbel Box Calculator",
     "description": "Custom and stock box prices, lead times, contacts and delivery terms from Ronbel, Russia.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "websiteUrl": "https://app.ronbel.ru/mcp_box",
     "repository": {
         "url": "https://github.com/Ybelyavsky/ronbel-mcp",
