@@ -82,6 +82,7 @@ curl --location 'https://app.ronbel.ru/api/box' \
 - `visualization` — 3D-визуализация
 - `calculation` — готовая текстовая строка расчёта
 - `errorInQuantity` — информация о расхождении тиража, если возвращается API
+- `similar` — похожие коробки в наличии, если есть
 
 Пример ошибки:
 
